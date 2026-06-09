@@ -1,0 +1,10 @@
+(   ) => {   }
+
+Função de seta     arrow function
+
+objeto
+pessoa = {
+    nome: "Lázaro",
+    idade: 99
+}
+pessoa.nome
